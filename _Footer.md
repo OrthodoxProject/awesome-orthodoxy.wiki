@@ -1,0 +1,1 @@
+This wiki is copied from the [repository](https://github.com/OrthodoxProject/awesome-orthodoxy) on each change, so edits made here are replaced. To change a page, edit its file in the repository: see the [contribution guidelines](Contribution-Guidelines).
