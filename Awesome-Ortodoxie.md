@@ -130,6 +130,7 @@ Contribuțiile sunt binevenite. Citește mai întâi [ghidul de contribuție](Gh
 ### Documentare
 
 - [Trinitas Film](https://www.trinitas.film) - Platforma de streaming a Patriarhiei Române, cu peste 150 de documentare, o parte gratuite și restul cu abonament.
+- [Filme pe O Chilie Athonită](https://www.chilieathonita.ro/category/filme/) - Categoria de filme a site-ului: filme artistice, seriale, scurtmetraje și documentare recomandate, multe cu subtitrare în limba română. Vezi [catalogul](O-Chilie-Athonită).
 
 ## Iconografie și artă sacră
 

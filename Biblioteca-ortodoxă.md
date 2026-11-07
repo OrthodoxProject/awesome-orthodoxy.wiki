@@ -16,6 +16,7 @@ Fiecare sursă are și paginile ei separate:
 - [Stavropoleos](Stavropoleos) - Biblioteca digitală a Mănăstirii Stavropoleos, cu partituri psaltice, cărți de cult și tipărituri vechi: 49 de cărți cu autor, 477 de titluri la „colecții”.
 - [e-religie](e-religie) - Biblioteca și videoteca platformei profesorilor de religie: 84 de cărți cu autor, 25 de titluri la „cărți pe teme”, 358 de filme.
 - [Revista Teologică](Revista-Teologică) - Arhiva revistei Mitropoliei Ardealului, din 1907 până azi: 107 titluri la „numere”.
+- [O Chilie Athonită](O-Chilie-Athonită) - Filmele recomandate pe site-ul chiliei athonite din Schitul Lacu, cu linkuri spre YouTube și spre paginile cu subtitrare în limba română: 143 de filme.
 
 ## Cărți pe autori
 
@@ -46,11 +47,12 @@ Fiecare sursă are și paginile ei separate:
 
 ## Video
 
-6.272 de filme: conferințe, slujbe, documentare și emisiuni.
+6.415 filme: conferințe, slujbe, documentare, filme artistice și emisiuni.
 
 - [Slujbe, acatiste și cântări](Video#slujbe-acatiste-și-cântări) (437)
 - [Conferințe și interviuri](Video#conferințe-și-interviuri) (1568)
-- [Documentare](Video-2#documentare) (290)
+- [Documentare](Video-2#documentare) (310)
+- [Filme artistice](Video-2#filme-artistice) (123)
 - [Emisiuni TV](Video-2#emisiuni-tv) (3616)
 - [Pentru ora de religie](Video-5#pentru-ora-de-religie) (358)
 - [Alte filme](Video-5#alte-filme) (3)
