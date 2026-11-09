@@ -17,6 +17,7 @@ Fiecare sursă are și paginile ei separate:
 - [e-religie](e-religie) - Biblioteca și videoteca platformei profesorilor de religie: 84 de cărți cu autor, 25 de titluri la „cărți pe teme”, 358 de filme.
 - [Revista Teologică](Revista-Teologică) - Arhiva revistei Mitropoliei Ardealului, din 1907 până azi: 107 titluri la „numere”.
 - [O Chilie Athonită](O-Chilie-Athonită) - Filmele recomandate pe site-ul chiliei athonite din Schitul Lacu, cu linkuri spre YouTube și spre paginile cu subtitrare în limba română: 143 de filme.
+- [Lumea Aventurilor](Lumea-Aventurilor) - Filmele studioului despre Muntele Athos, în limba română sau cu subtitrare în română, grupate pe mănăstiri și schituri: 16 filme.
 
 ## Cărți pe autori
 
@@ -47,11 +48,11 @@ Fiecare sursă are și paginile ei separate:
 
 ## Video
 
-6.415 filme: conferințe, slujbe, documentare, filme artistice și emisiuni.
+6.431 de filme: conferințe, slujbe, documentare, filme artistice și emisiuni.
 
 - [Slujbe, acatiste și cântări](Video#slujbe-acatiste-și-cântări) (437)
 - [Conferințe și interviuri](Video#conferințe-și-interviuri) (1568)
-- [Documentare](Video-2#documentare) (310)
+- [Documentare](Video-2#documentare) (326)
 - [Filme artistice](Video-2#filme-artistice) (123)
 - [Emisiuni TV](Video-2#emisiuni-tv) (3616)
 - [Pentru ora de religie](Video-5#pentru-ora-de-religie) (358)
